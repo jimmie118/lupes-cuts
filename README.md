@@ -20,7 +20,6 @@ A service with a blank price shows "Call or text".
 - Real prices and hours (in `content/site.json`)
 - All site text is in `js/i18n.js`; the EN/ES switch remembers the visitor's choice and defaults to their phone's language
 - Booking: set up a free Cal.com account and paste its inline embed into `book.html` (text/call works until then)
-- Contact form: create a free form at formspree.io and replace `YOUR_FORM_ID` in `contact.html`
 - Photos came from @lupes_cuts on Instagram; confirm Lupe is fine with them being used
 
 ## Deploy (Cloudflare Pages)

@@ -48,17 +48,14 @@
           <table class="hours"><tbody data-hours></tbody></table>
           <iframe class="map" title="Map to Lupe's Cuts" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=2716+N+Broadway+Ste+205,+Los+Angeles,+CA+90031&amp;z=16&amp;output=embed"></iframe>
         </div>
-        <div class="card">
-          <h3 data-i18n="msg_h">Send a message</h3>
-          <!-- TODO: create a free form at formspree.io and replace YOUR_FORM_ID -->
-          <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-            <label><span data-i18n="f_name">Name</span> <input name="name" required autocomplete="name"></label>
-            <label><span data-i18n="f_email">Email</span> <input type="email" name="email" required autocomplete="email"></label>
-            <label><span data-i18n="f_phone">Phone (optional)</span> <input type="tel" name="phone" autocomplete="tel"></label>
-            <label><span data-i18n="f_msg">Message</span> <textarea name="message" required></textarea></label>
-            <button class="btn btn-red" type="submit" data-i18n="f_send">Send</button>
-            <p><span data-i18n="f_note">For appointments, texting is fastest.</span> <a href="sms:+13238412030">(323) 841-2030</a></p>
-          </form>
+        <div class="card" style="text-align:center">
+          <h3 data-i18n="book_box_h">Text or call</h3>
+          <p class="big-number">(323) 841-2030</p>
+          <div class="actions" style="justify-content:center">
+            <a class="btn btn-red" href="sms:+13238412030" data-i18n="text_lupe">Send a text</a>
+            <a class="btn btn-black" href="tel:+13238412030" data-i18n="call">Call</a>
+          </div>
+          <p style="margin-top:1.5rem" data-i18n="pay">Payment: Zelle or cash</p>
         </div>
       </div>
     </section>

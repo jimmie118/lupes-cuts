@@ -11,8 +11,7 @@ window.I18N = {
     foot_lang: 'Hablamos español',
     gallery_h: 'The work', gallery_lead: 'Recent cuts from Lupe’s chair. Follow @lupes_cuts on Instagram for more.',
     book_h: 'Book a cut', book_lead: 'Call or text and we’ll find a time that works for you.', book_box_h: 'Text or call',
-    contact_h: 'Visit Lupe’s Cuts', loc_h: 'Location', hours_h: 'Hours', msg_h: 'Send a message',
-    f_name: 'Name', f_email: 'Email', f_phone: 'Phone (optional)', f_msg: 'Message', f_send: 'Send',
+    contact_h: 'Visit Lupe’s Cuts', loc_h: 'Location', hours_h: 'Hours',
     f_note: 'For appointments, texting is fastest.', ig: 'on Instagram'
   },
   es: {
@@ -26,8 +25,7 @@ window.I18N = {
     foot_lang: 'We speak English',
     gallery_h: 'El trabajo', gallery_lead: 'Cortes recientes de la silla de Lupe. Síguela en Instagram: @lupes_cuts.',
     book_h: 'Haz tu cita', book_lead: 'Llama o manda un texto y te buscamos un horario que te funcione.', book_box_h: 'Manda texto o llama',
-    contact_h: 'Visita Lupe’s Cuts', loc_h: 'Ubicación', hours_h: 'Horario', msg_h: 'Mándanos un mensaje',
-    f_name: 'Nombre', f_email: 'Correo', f_phone: 'Teléfono (opcional)', f_msg: 'Mensaje', f_send: 'Enviar',
+    contact_h: 'Visita Lupe’s Cuts', loc_h: 'Ubicación', hours_h: 'Horario',
     f_note: 'Para citas, lo más rápido es mandar un texto.', ig: 'en Instagram'
   }
 };
