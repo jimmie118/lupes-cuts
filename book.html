@@ -3,65 +3,66 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Book an appointment | Lupe's Cuts</title>
+  <title>Book a cut | Lupe's Cuts</title>
   <meta name="description" content="Book a haircut with Lupe. Call or text (323) 841-2030.">
-  <meta property="og:title" content="Book an appointment | Lupe's Cuts">
+  <meta property="og:title" content="Book a cut | Lupe's Cuts">
   <meta property="og:description" content="Book a haircut with Lupe. Call or text (323) 841-2030.">
   <meta property="og:image" content="https://lupescuts.com/images/shop.jpg">
-  <meta name="theme-color" content="#141414">
+  <meta name="theme-color" content="#111111">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💈</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Yellowtail&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <div class="announcement" data-announcement hidden></div>
   <header class="site-header">
     <div class="wrap">
-      <a class="logo" href="index.html">Lupe's <span>Cuts</span></a>
+      <a class="logo" href="index.html" aria-label="Lupe's Cuts home"><span class="script">Lupe's</span><span class="block">CUTS</span></a>
       <button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button>
       <nav class="nav">
-        <a href="index.html">Home</a>
-        <a href="gallery.html">Gallery</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
-        <a class="btn btn-primary" href="book.html">Book now</a>
+        <a href="index.html#services" data-i18n="nav_services">Services</a>
+        <a href="gallery.html" data-i18n="nav_gallery">Gallery</a>
+        <a href="about.html" data-i18n="nav_about">About</a>
+        <a href="contact.html" data-i18n="nav_contact">Contact</a>
+        <div class="lang" role="group" aria-label="Language / Idioma">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="es" aria-pressed="false">ES</button>
+        </div>
+        <a class="btn btn-red" href="book.html" data-i18n="book">Book now</a>
       </nav>
     </div>
   </header>
-  <div class="pole"></div>
-
   <main>
     <section class="page-head">
       <div class="wrap">
-        <p class="eyebrow">Book</p>
-        <h1>Book an appointment</h1>
-        <p class="lead">Lupe's Cuts is appointment only. Call or text Lupe and she'll find a time that works for you.</p>
-        <div style="margin-top:2rem">
-          <!-- TODO: once Cal.com is set up, replace this box with the Cal.com inline embed
-               (Event type > Embed > Inline: paste the generated <div> and <script>). -->
-          <div class="embed-box">
-            <h3>Text or call Lupe</h3>
-            <p style="font-size:1.4rem;font-weight:700;margin:.5rem 0 1.5rem">(323) 841-2030</p>
-            <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap">
-              <a class="btn btn-primary" href="sms:+13238412030">Send a text</a>
-              <a class="btn btn-ghost" href="tel:+13238412030">Call</a>
-            </div>
-            <p class="form-note" style="margin-top:1.5rem">Hablamos español. Payment: <span data-payment>Zelle or cash</span>.</p>
+        <h1 data-i18n="book_h">Book a cut</h1>
+        <p class="lead" data-i18n="book_lead">Call or text Lupe and she’ll find a time that works for you.</p>
+      </div>
+    </section>
+    <section class="light">
+      <div class="wrap">
+        <!-- TODO: when Cal.com is set up, paste its inline embed here (Event type > Embed > Inline). -->
+        <div class="card" style="text-align:center;max-width:640px;margin:0 auto">
+          <h3 data-i18n="book_box_h">Text or call Lupe</h3>
+          <p class="big-number">(323) 841-2030</p>
+          <div class="actions" style="justify-content:center">
+            <a class="btn btn-red" href="sms:+13238412030" data-i18n="text_lupe">Text Lupe</a>
+            <a class="btn btn-black" href="tel:+13238412030" data-i18n="call">Call</a>
           </div>
+          <p style="margin-top:1.5rem" data-i18n="pay">Payment: Zelle or cash</p>
         </div>
       </div>
     </section>
   </main>
-
-  <div class="pole"></div>
   <footer class="site-footer">
     <div class="wrap">
-      <div>© <span class="year"></span> Lupe's Cuts · 2716 N Broadway, Ste 205, Los Angeles, CA 90031 · Hablamos español</div>
-      <div><a href="tel:+13238412030">(323) 841-2030</a> · <a href="https://www.instagram.com/lupes_cuts/" rel="noopener">Instagram</a></div>
+      <span>© <span class="year"></span> Lupe's Cuts · 2716 N Broadway, Ste 205 · Lincoln Heights, LA</span>
+      <span><a href="tel:+13238412030">(323) 841-2030</a> · <a href="https://www.instagram.com/lupes_cuts/" rel="noopener">@lupes_cuts</a></span>
+      <span data-i18n="foot_lang">Hablamos español</span>
     </div>
   </footer>
+  <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

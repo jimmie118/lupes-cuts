@@ -1,30 +1,28 @@
-# Pages CMS config (https://pagescms.org): gives Lupe a simple editing screen
-# for prices, services, hours and an announcement banner.
+# Pages CMS (https://pagescms.org): Lupe's simple editing screen.
+# Labels are in Spanish so she can edit comfortably; each text has an English and Spanish field.
 content:
   - name: site
-    label: Prices, hours & announcement
+    label: Precios, horario y anuncio
     type: file
     path: content/site.json
     format: json
     fields:
-      - name: announcement
-        label: Announcement banner (leave blank to hide)
-        type: string
+      - { name: announcement_es, label: "Anuncio en español (déjalo en blanco para ocultarlo)", type: string }
+      - { name: announcement_en, label: "Anuncio en inglés / Announcement in English", type: string }
       - name: services
-        label: Services & prices
+        label: Servicios y precios
         type: object
         list: true
         fields:
-          - { name: name, label: Service, type: string }
-          - { name: description, label: Short description, type: string }
-          - { name: price, label: "Price (e.g. $30). Blank shows 'Call or text'", type: string }
+          - { name: name_es, label: Servicio (español), type: string }
+          - { name: name_en, label: Servicio (inglés), type: string }
+          - { name: price, label: "Precio (ej. $30). En blanco dice 'Llama o manda texto'", type: string }
       - name: hours
-        label: Hours
+        label: Horario
         type: object
         list: true
         fields:
-          - { name: days, label: Days, type: string }
-          - { name: time, label: Hours, type: string }
-      - name: payment
-        label: Payment accepted
-        type: string
+          - { name: days_es, label: Días (español), type: string }
+          - { name: days_en, label: Días (inglés), type: string }
+          - { name: time_es, label: Horas (español), type: string }
+          - { name: time_en, label: Horas (inglés), type: string }

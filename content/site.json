@@ -1,15 +1,15 @@
 {
-  "announcement": "",
+  "announcement_en": "",
+  "announcement_es": "",
   "services": [
-    { "name": "Haircut", "description": "Clippers and scissors, styled the way you like it", "price": "" },
-    { "name": "Fade", "description": "Skin, low, mid or high, blended clean", "price": "" },
-    { "name": "Kids cut", "description": "Patient with first-timers", "price": "" },
-    { "name": "Beard trim & lineup", "description": "Shape-up and sharp edges", "price": "" },
-    { "name": "Men's perm", "description": "Ask Lupe about texture and curl", "price": "" }
+    { "name_en": "Haircut", "name_es": "Corte de cabello", "price": "" },
+    { "name_en": "Fade", "name_es": "Fade", "price": "" },
+    { "name_en": "Kids cut", "name_es": "Corte para niños", "price": "" },
+    { "name_en": "Beard & lineup", "name_es": "Barba y contorno", "price": "" },
+    { "name_en": "Men's perm", "name_es": "Permanente", "price": "" }
   ],
   "hours": [
-    { "days": "Monday – Saturday", "time": "By appointment" },
-    { "days": "Sunday", "time": "By appointment" }
-  ],
-  "payment": "Zelle or cash"
+    { "days_en": "Monday – Saturday", "days_es": "Lunes a sábado", "time_en": "Call or text", "time_es": "Llama o manda texto" },
+    { "days_en": "Sunday", "days_es": "Domingo", "time_en": "Call or text", "time_es": "Llama o manda texto" }
+  ]
 }

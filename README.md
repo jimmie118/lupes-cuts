@@ -12,14 +12,15 @@ Website for Lupe's Cuts, served at **lupescuts.com**. Plain HTML/CSS/JS, no buil
 Placeholders are marked with `TODO` comments. Search for `TODO` to find everything that still needs real info.
 
 ## Editing prices, hours and the announcement banner
-These live in `content/site.json`, which the pages read when they load. Lupe can edit it without touching code through
+These live in `content/site.json` (English and Spanish fields), which the pages read when they load. Lupe can edit it without touching code through
 [Pages CMS](https://pagescms.org): sign in there with GitHub, open this repo, then invite Lupe by email from the
 project's Collaborators page. `.pages.yml` defines her editing form. Saving commits to the repo and Cloudflare redeploys.
 A service with a blank price shows "Call or text".
 
 ## Still to fill in
 - Real prices and hours (in `content/site.json`)
-- Lupe's own story on `about.html`
+- Lupe's own story (about text is in `js/i18n.js`, English and Spanish)
+- All site text is in `js/i18n.js`; the EN/ES switch remembers the visitor's choice and defaults to their phone's language
 - Booking: set up a free Cal.com account and paste its inline embed into `book.html` (text/call works until then)
 - Contact form: create a free form at formspree.io and replace `YOUR_FORM_ID` in `contact.html`
 - Photos came from @lupes_cuts on Instagram; confirm Lupe is fine with them being used

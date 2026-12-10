@@ -3,106 +3,115 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Lupe's Cuts | Barbershop in Lincoln Heights, Los Angeles</title>
-  <meta name="description" content="Appointment-only barbershop on N Broadway in Lincoln Heights. Fades, haircuts and kids' cuts by Lupe. 5 stars on Yelp. Hablamos español.">
-  <meta property="og:title" content="Lupe's Cuts | Barbershop in Lincoln Heights, Los Angeles">
-  <meta property="og:description" content="Appointment-only barbershop on N Broadway in Lincoln Heights. Fades, haircuts and kids' cuts by Lupe. 5 stars on Yelp. Hablamos español.">
+  <title>Lupe's Cuts | Barber in Lincoln Heights, Los Angeles</title>
+  <meta name="description" content="Fresh fades, haircuts and kids' cuts by Lupe on N Broadway in Lincoln Heights, Los Angeles. 5 stars on Yelp. Hablamos español.">
+  <meta property="og:title" content="Lupe's Cuts | Barber in Lincoln Heights, Los Angeles">
+  <meta property="og:description" content="Fresh fades, haircuts and kids' cuts by Lupe on N Broadway in Lincoln Heights, Los Angeles. 5 stars on Yelp. Hablamos español.">
   <meta property="og:image" content="https://lupescuts.com/images/shop.jpg">
-  <meta name="theme-color" content="#141414">
+  <meta name="theme-color" content="#111111">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💈</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Yellowtail&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <div class="announcement" data-announcement hidden></div>
   <header class="site-header">
     <div class="wrap">
-      <a class="logo" href="index.html">Lupe's <span>Cuts</span></a>
+      <a class="logo" href="index.html" aria-label="Lupe's Cuts home"><span class="script">Lupe's</span><span class="block">CUTS</span></a>
       <button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button>
       <nav class="nav">
-        <a href="index.html" aria-current="page">Home</a>
-        <a href="gallery.html">Gallery</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
-        <a class="btn btn-primary" href="book.html">Book now</a>
+        <a href="index.html#services" data-i18n="nav_services">Services</a>
+        <a href="gallery.html" data-i18n="nav_gallery">Gallery</a>
+        <a href="about.html" data-i18n="nav_about">About</a>
+        <a href="contact.html" data-i18n="nav_contact">Contact</a>
+        <div class="lang" role="group" aria-label="Language / Idioma">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="es" aria-pressed="false">ES</button>
+        </div>
+        <a class="btn btn-red" href="book.html" data-i18n="book">Book now</a>
       </nav>
     </div>
   </header>
-  <div class="pole"></div>
-
   <main>
     <section class="hero">
-      <img class="bg" src="images/shop.jpg" alt="Inside Lupe's Cuts: two black barber chairs, red curtains and a barber pole">
       <div class="wrap">
-        <p class="eyebrow">Barbershop · Lincoln Heights, Los Angeles</p>
-        <h1>Fresh cuts.<br>Good vibes.</h1>
-        <p class="lead">Lupe's Cuts is a welcoming, appointment-only barbershop on North Broadway. Fades, classic cuts and kids' cuts, with a cold soda and good music while you wait. Hablamos español.</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="book.html">Book an appointment</a>
-          <a class="btn btn-light" href="#services">Services</a>
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="eyebrow">Lincoln Heights, Los Angeles</p>
+          <h1 data-i18n="h1">Fresh cuts.</h1>
+          <p class="lead" data-i18n="lead">Fades, classic cuts and kids’ cuts on North Broadway, with good music and a cold soda waiting.</p>
+          <div class="actions">
+          <a class="btn btn-black" href="book.html" data-i18n="book">Book now</a>
+          <a class="btn btn-white" href="sms:+13238412030" data-i18n="text_lupe">Text Lupe</a>
         </div>
-        <a class="rating" href="https://www.yelp.com/search?find_desc=Lupe%27s+Cuts&find_loc=2716+N+Broadway+Los+Angeles+CA" rel="noopener" style="color:#fff;text-decoration:none"><span class="stars">★★★★★</span> 5.0 on Yelp · 21 reviews</a>
+        </div>
+        <div class="hero-art">
+          <div class="sign" role="img" aria-label="Lupe's Cuts neon sign">
+            <div class="s1">Lupe's</div><div class="s2">CUTS</div><div class="s3" data-i18n="tagline">big heart</div>
+          </div>
+          <div class="pole" aria-hidden="true">
+            <div class="arm top"></div><div class="arm bot"></div>
+            <div class="ball"></div><div class="cap"></div>
+            <div class="tube"><div class="stripes"></div><div class="shade"></div><div class="glint"></div></div>
+            <div class="cap bottom"></div><div class="tip"></div>
+          </div>
+        </div>
       </div>
     </section>
-
     <section class="services" id="services">
       <div class="wrap">
-        <p class="eyebrow">Services</p>
-        <h2>Services &amp; prices</h2>
+        <h2 data-i18n="services_h">Services</h2>
+        <!-- Services and prices come from content/site.json (Lupe edits them in Pages CMS) -->
         <ul class="price-list" data-services>
-          <li><span class="name">Haircut</span><span class="dots"></span><span class="price"><small>Call or text</small></span></li>
+          <li><span class="name">Haircut</span><span class="price">Call or text</span></li>
         </ul>
-        <p class="note">By appointment only. Payment: <span data-payment>Zelle or cash</span>.</p>
+        <p class="note" data-i18n="pay">Payment: Zelle or cash</p>
       </div>
     </section>
-
-    <section>
+    <section class="work">
       <div class="wrap">
-        <p class="eyebrow">Recent work</p>
-        <h2>From the chair</h2>
-        <div class="gallery-grid">
-          <img src="images/cut-01.jpg" alt="Textured top with taper" loading="lazy">
-          <img src="images/cut-03.jpg" alt="Curly top with fade" loading="lazy">
-          <img src="images/cut-08.jpg" alt="Pompadour with low fade" loading="lazy">
-          <img src="images/cut-02.jpg" alt="Mid fade" loading="lazy">
+        <h2 data-i18n="work_h">Fresh from the chair</h2>
+        <div class="grid4">
+          <img class="photo reveal" style="--r:-3deg" src="images/cut-01.jpg" alt="Textured top with taper" loading="lazy">
+          <img class="photo reveal" style="--r:2deg" src="images/cut-03.jpg" alt="Curly top with fade" loading="lazy">
+          <img class="photo reveal" style="--r:-1deg" src="images/cut-08.jpg" alt="Pompadour with low fade" loading="lazy">
+          <img class="photo reveal" style="--r:3deg" src="images/cut-09.jpg" alt="Fade and styled top" loading="lazy">
         </div>
-        <p style="margin-top:1.5rem"><a href="gallery.html">See the full gallery →</a></p>
+        <a class="more-link" href="gallery.html" data-i18n="see_gallery">See the full gallery →</a>
       </div>
     </section>
-
     <section class="reviews">
       <div class="wrap">
-        <p class="eyebrow">What clients say</p>
-        <h2>5 stars on Yelp</h2>
+        <p class="eyebrow"><span class="stars">★★★★★</span> <span data-i18n="rating">5.0 on Yelp</span></p>
+        <h2 data-i18n="reviews_h">What clients say</h2>
         <div class="review-grid">
           <blockquote class="review"><p>“She listens to what you want and makes it happen. Her barbershop brings a home with the best music, las románticas.”</p><cite>Ms D. · Yelp</cite></blockquote>
           <blockquote class="review"><p>“I've been bringing my son to Lupe since he was in middle school! He's now 19! The vibe is calm and her studio is always super clean.”</p><cite>Lindsie D. · Yelp</cite></blockquote>
           <blockquote class="review"><p>“Nice place, quality haircuts, and best of all affordable! Also offers coffee and delicious Mexican candy.”</p><cite>Gus R. · Yelp</cite></blockquote>
         </div>
+        <!-- Optional: add one official Yelp embed for the live rating. On Yelp, open a review, choose "Embed review", paste the code here. -->
+        <a class="more-link" style="color:#FF6B61" href="https://www.yelp.com/search?find_desc=Lupe%27s+Cuts&find_loc=2716+N+Broadway+Los+Angeles+CA" rel="noopener" data-i18n="reviews_more">Read all reviews on Yelp →</a>
       </div>
     </section>
-
     <section class="cta">
       <div class="wrap">
-        <h2>Ready for a fresh cut?</h2>
-        <p class="lead">Book online or send Lupe a text. She'll work around your schedule.</p>
-        <div class="actions">
-          <a class="btn btn-light" href="book.html">Book now</a>
-          <a class="btn btn-light" href="sms:+13238412030">Text (323) 841-2030</a>
+        <h2 data-i18n="cta_h">Ready for a fresh cut?</h2>
+        <p class="lead" data-i18n="cta_lead">Send Lupe a text and she’ll find a time that works for you.</p>
+        <div class="actions" style="justify-content:center">
+          <a class="btn btn-black" href="book.html" data-i18n="book">Book now</a>
+          <a class="btn btn-white" href="sms:+13238412030" data-i18n="text_lupe">Text Lupe</a>
         </div>
       </div>
     </section>
   </main>
-
-  <div class="pole"></div>
   <footer class="site-footer">
     <div class="wrap">
-      <div>© <span class="year"></span> Lupe's Cuts · 2716 N Broadway, Ste 205, Los Angeles, CA 90031 · Hablamos español</div>
-      <div><a href="tel:+13238412030">(323) 841-2030</a> · <a href="https://www.instagram.com/lupes_cuts/" rel="noopener">Instagram</a></div>
+      <span>© <span class="year"></span> Lupe's Cuts · 2716 N Broadway, Ste 205 · Lincoln Heights, LA</span>
+      <span><a href="tel:+13238412030">(323) 841-2030</a> · <a href="https://www.instagram.com/lupes_cuts/" rel="noopener">@lupes_cuts</a></span>
+      <span data-i18n="foot_lang">Hablamos español</span>
     </div>
   </footer>
+  <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
