@@ -5,7 +5,6 @@ Website for Lupe's Cuts, served at **lupescuts.com**. Plain HTML/CSS/JS, no buil
 ## Pages
 - `index.html`: hero, services and prices, recent work, Book button
 - `gallery.html`: photo grid
-- `about.html`: Lupe's story
 - `book.html`: online booking (scheduler embed)
 - `contact.html`: address, hours, map, contact form
 
@@ -19,7 +18,6 @@ A service with a blank price shows "Call or text".
 
 ## Still to fill in
 - Real prices and hours (in `content/site.json`)
-- Lupe's own story (about text is in `js/i18n.js`, English and Spanish)
 - All site text is in `js/i18n.js`; the EN/ES switch remembers the visitor's choice and defaults to their phone's language
 - Booking: set up a free Cal.com account and paste its inline embed into `book.html` (text/call works until then)
 - Contact form: create a free form at formspree.io and replace `YOUR_FORM_ID` in `contact.html`
