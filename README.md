@@ -11,12 +11,18 @@ Website for Lupe's Cuts, served at **lupescuts.com**. Plain HTML/CSS/JS, no buil
 
 Placeholders are marked with `TODO` comments. Search for `TODO` to find everything that still needs real info.
 
+## Editing prices, hours and the announcement banner
+These live in `content/site.json`, which the pages read when they load. Lupe can edit it without touching code through
+[Pages CMS](https://pagescms.org): sign in there with GitHub, open this repo, then invite Lupe by email from the
+project's Collaborators page. `.pages.yml` defines her editing form. Saving commits to the repo and Cloudflare redeploys.
+A service with a blank price shows "Call or text".
+
 ## Still to fill in
-- Services and prices, hours, address, phone, Instagram
-- Photos: put them in `images/` and swap the `.ph` placeholder divs for `<img>` tags
-- Booking: paste the Square Appointments or Cal.com embed into `book.html`
+- Real prices and hours (in `content/site.json`)
+- Lupe's own story on `about.html`
+- Booking: set up a free Cal.com account and paste its inline embed into `book.html` (text/call works until then)
 - Contact form: create a free form at formspree.io and replace `YOUR_FORM_ID` in `contact.html`
-- Map: Google Maps > Share > Embed a map, paste the iframe into `contact.html`
+- Photos came from @lupes_cuts on Instagram; confirm Lupe is fine with them being used
 
 ## Deploy (Cloudflare Pages)
 1. Cloudflare dashboard > Workers & Pages > Create > Pages > Connect to Git, pick this repo.

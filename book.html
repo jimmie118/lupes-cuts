@@ -4,14 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Book an appointment | Lupe's Cuts</title>
-  <meta name="description" content="Book a haircut with Lupe online.">
+  <meta name="description" content="Book a haircut with Lupe. Call or text (323) 841-2030.">
+  <meta property="og:title" content="Book an appointment | Lupe's Cuts">
+  <meta property="og:description" content="Book a haircut with Lupe. Call or text (323) 841-2030.">
+  <meta property="og:image" content="https://lupescuts.com/images/shop.jpg">
+  <meta name="theme-color" content="#141414">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💈</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <div class="announcement" data-announcement hidden></div>
   <header class="site-header">
     <div class="wrap">
       <a class="logo" href="index.html">Lupe's <span>Cuts</span></a>
@@ -25,32 +30,36 @@
       </nav>
     </div>
   </header>
+  <div class="pole"></div>
 
   <main>
     <section class="page-head">
       <div class="wrap">
         <p class="eyebrow">Book</p>
         <h1>Book an appointment</h1>
-        <p class="lead">Choose a service and a time below. You'll get a confirmation by email or text.</p>
+        <p class="lead">Lupe's Cuts is appointment only. Call or text Lupe and she'll find a time that works for you.</p>
         <div style="margin-top:2rem">
-          <!-- TODO: paste the scheduler embed here.
-               Square Appointments: Dashboard > Appointments > Online booking > Booking site > "Add to website" (copy the embed snippet).
-               Cal.com: Event type > Embed > Inline, paste the generated <div> + <script>. -->
+          <!-- TODO: once Cal.com is set up, replace this box with the Cal.com inline embed
+               (Event type > Embed > Inline: paste the generated <div> and <script>). -->
           <div class="embed-box">
-            <div>
-              <h3>Online booking coming soon</h3>
-              <p>In the meantime, call or text <a href="tel:+15555555555">(555) 555-5555</a>.</p>
+            <h3>Text or call Lupe</h3>
+            <p style="font-size:1.4rem;font-weight:700;margin:.5rem 0 1.5rem">(323) 841-2030</p>
+            <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap">
+              <a class="btn btn-primary" href="sms:+13238412030">Send a text</a>
+              <a class="btn btn-ghost" href="tel:+13238412030">Call</a>
             </div>
+            <p class="form-note" style="margin-top:1.5rem">Hablamos español. Payment: <span data-payment>Zelle or cash</span>.</p>
           </div>
         </div>
       </div>
     </section>
   </main>
 
+  <div class="pole"></div>
   <footer class="site-footer">
     <div class="wrap">
-      <div>© <span class="year"></span> Lupe's Cuts · <!-- TODO: address -->123 Main St, Your City</div>
-      <div><a href="tel:+15555555555">(555) 555-5555</a> · <a href="https://instagram.com/" rel="noopener">Instagram</a></div>
+      <div>© <span class="year"></span> Lupe's Cuts · 2716 N Broadway, Ste 205, Los Angeles, CA 90031 · Hablamos español</div>
+      <div><a href="tel:+13238412030">(323) 841-2030</a> · <a href="https://www.instagram.com/lupes_cuts/" rel="noopener">Instagram</a></div>
     </div>
   </footer>
   <script src="js/main.js"></script>

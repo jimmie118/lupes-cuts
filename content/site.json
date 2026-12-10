@@ -1,0 +1,15 @@
+{
+  "announcement": "",
+  "services": [
+    { "name": "Haircut", "description": "Clippers and scissors, styled the way you like it", "price": "" },
+    { "name": "Fade", "description": "Skin, low, mid or high, blended clean", "price": "" },
+    { "name": "Kids cut", "description": "Patient with first-timers", "price": "" },
+    { "name": "Beard trim & lineup", "description": "Shape-up and sharp edges", "price": "" },
+    { "name": "Men's perm", "description": "Ask Lupe about texture and curl", "price": "" }
+  ],
+  "hours": [
+    { "days": "Monday – Saturday", "time": "By appointment" },
+    { "days": "Sunday", "time": "By appointment" }
+  ],
+  "payment": "Zelle or cash"
+}

@@ -3,15 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Contact & hours | Lupe's Cuts</title>
-  <meta name="description" content="Location, hours and contact for Lupe's Cuts.">
+  <title>Contact & location | Lupe's Cuts</title>
+  <meta name="description" content="2716 N Broadway, Ste 205, Los Angeles, CA 90031. Call or text (323) 841-2030.">
+  <meta property="og:title" content="Contact & location | Lupe's Cuts">
+  <meta property="og:description" content="2716 N Broadway, Ste 205, Los Angeles, CA 90031. Call or text (323) 841-2030.">
+  <meta property="og:image" content="https://lupescuts.com/images/shop.jpg">
+  <meta name="theme-color" content="#141414">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💈</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <div class="announcement" data-announcement hidden></div>
   <header class="site-header">
     <div class="wrap">
       <a class="logo" href="index.html">Lupe's <span>Cuts</span></a>
@@ -25,51 +30,47 @@
       </nav>
     </div>
   </header>
+  <div class="pole"></div>
 
   <main>
     <section class="page-head">
       <div class="wrap">
         <p class="eyebrow">Contact</p>
-        <h1>Visit or say hi</h1>
+        <h1>Visit Lupe's Cuts</h1>
       </div>
     </section>
     <section style="padding-top:1rem">
       <div class="wrap split" style="align-items:start">
         <div class="card">
           <h3>Location</h3>
-          <!-- TODO: real address -->
-          <p>123 Main St<br>Your City, ST 00000</p>
+          <p>2716 N Broadway, Ste 205<br>Los Angeles, CA 90031<br>Lincoln Heights</p>
+          <p><a href="tel:+13238412030">(323) 841-2030</a> · call or text<br><a href="https://www.instagram.com/lupes_cuts/" rel="noopener">@lupes_cuts</a> on Instagram</p>
           <h3 style="margin-top:1.5rem">Hours</h3>
-          <table class="hours">
-            <!-- TODO: real hours -->
-            <tr><td>Monday</td><td>Closed</td></tr>
-            <tr><td>Tuesday – Friday</td><td>10am – 7pm</td></tr>
-            <tr><td>Saturday</td><td>9am – 4pm</td></tr>
-            <tr><td>Sunday</td><td>Closed</td></tr>
-          </table>
-          <!-- TODO: replace with a Google Maps embed: Google Maps > Share > Embed a map > copy iframe src -->
-          <div class="embed-box" style="min-height:240px;margin-top:1.5rem">Map coming soon</div>
+          <table class="hours" data-hours><tr><td>All week</td><td>By appointment</td></tr></table>
+          <iframe class="map" title="Map to Lupe's Cuts" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=2716+N+Broadway+Ste+205,+Los+Angeles,+CA+90031&amp;z=16&amp;output=embed"></iframe>
         </div>
         <div class="card">
           <h3>Send a message</h3>
-          <!-- TODO: create a form at formspree.io and replace YOUR_FORM_ID -->
+          <!-- TODO: create a free form at formspree.io and replace YOUR_FORM_ID -->
           <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
             <label>Name <input name="name" required autocomplete="name"></label>
             <label>Email <input type="email" name="email" required autocomplete="email"></label>
             <label>Phone (optional) <input type="tel" name="phone" autocomplete="tel"></label>
             <label>Message <textarea name="message" required></textarea></label>
             <button class="btn btn-primary" type="submit">Send</button>
-            <p class="form-note">For appointments, the fastest way is the <a href="book.html">booking page</a>.</p>
+            <p class="form-note">For appointments, texting Lupe is fastest: <a href="sms:+13238412030">(323) 841-2030</a>.</p>
           </form>
         </div>
       </div>
     </section>
   </main>
 
+  <div class="pole"></div>
   <footer class="site-footer">
     <div class="wrap">
-      <div>© <span class="year"></span> Lupe's Cuts · <!-- TODO: address -->123 Main St, Your City</div>
-      <div><a href="tel:+15555555555">(555) 555-5555</a> · <a href="https://instagram.com/" rel="noopener">Instagram</a></div>
+      <div>© <span class="year"></span> Lupe's Cuts · 2716 N Broadway, Ste 205, Los Angeles, CA 90031 · Hablamos español</div>
+      <div><a href="tel:+13238412030">(323) 841-2030</a> · <a href="https://www.instagram.com/lupes_cuts/" rel="noopener">Instagram</a></div>
     </div>
   </footer>
   <script src="js/main.js"></script>
