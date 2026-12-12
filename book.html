@@ -41,8 +41,9 @@
     </section>
     <section class="light">
       <div class="wrap">
-        <!-- TODO: when Cal.com is set up, paste its inline embed here (Event type > Embed > Inline). -->
-        <div class="card" style="text-align:center;max-width:640px;margin:0 auto">
+        <!-- Cal.com calendar appears here once "cal_link" is set in content/booking.json (see js/booking.js) -->
+        <div id="cal-inline" class="cal-box" hidden></div>
+        <div id="book-fallback" class="card" style="text-align:center;max-width:640px;margin:0 auto">
           <h3 data-i18n="book_box_h">Text or call</h3>
           <p class="big-number">(323) 841-2030</p>
           <div class="actions" style="justify-content:center">
@@ -63,5 +64,6 @@
   </footer>
   <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
+  <script src="js/booking.js"></script>
 </body>
 </html>

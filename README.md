@@ -19,7 +19,7 @@ A service with a blank price shows "Call or text".
 ## Still to fill in
 - Real prices and hours (in `content/site.json`)
 - All site text is in `js/i18n.js`; the EN/ES switch remembers the visitor's choice and defaults to their phone's language
-- Booking: set up a free Cal.com account and paste its inline embed into `book.html` (text/call works until then)
+- Booking (ready, switched off): create the Cal.com event, then put its link (e.g. `lupescuts/haircut`) in `cal_link` in `content/booking.json`. The Book page then shows the calendar above the text/call card. Leave it blank to keep it off. That file is kept out of Lupe's editing screen on purpose.
 - Photos came from @lupes_cuts on Instagram; confirm Lupe is fine with them being used
 
 ## Deploy (Cloudflare Pages)

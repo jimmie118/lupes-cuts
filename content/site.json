@@ -2,14 +2,44 @@
   "announcement_en": "",
   "announcement_es": "",
   "services": [
-    { "name_en": "Haircut", "name_es": "Corte de cabello", "price": "" },
-    { "name_en": "Fade", "name_es": "Fade", "price": "" },
-    { "name_en": "Kids cut", "name_es": "Corte para niños", "price": "" },
-    { "name_en": "Beard & lineup", "name_es": "Barba y contorno", "price": "" },
-    { "name_en": "Men's perm", "name_es": "Permanente", "price": "" }
+    {
+      "name_en": "Haircut",
+      "name_es": "Corte de cabello",
+      "price": ""
+    },
+    {
+      "name_en": "Fade",
+      "name_es": "Fade",
+      "price": ""
+    },
+    {
+      "name_en": "Kids cut",
+      "name_es": "Corte para niños",
+      "price": ""
+    },
+    {
+      "name_en": "Beard & lineup",
+      "name_es": "Barba y contorno",
+      "price": ""
+    },
+    {
+      "name_en": "Men's perm",
+      "name_es": "Permanente",
+      "price": ""
+    }
   ],
   "hours": [
-    { "days_en": "Monday – Saturday", "days_es": "Lunes a sábado", "time_en": "Call or text", "time_es": "Llama o manda texto" },
-    { "days_en": "Sunday", "days_es": "Domingo", "time_en": "Call or text", "time_es": "Llama o manda texto" }
+    {
+      "days_en": "Monday – Saturday",
+      "days_es": "Lunes a sábado",
+      "time_en": "Call or text",
+      "time_es": "Llama o manda texto"
+    },
+    {
+      "days_en": "Sunday",
+      "days_es": "Domingo",
+      "time_en": "Call or text",
+      "time_es": "Llama o manda texto"
+    }
   ]
 }

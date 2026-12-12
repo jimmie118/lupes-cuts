@@ -160,3 +160,7 @@ textarea { min-height: 140px; resize: vertical; }
   .grid4, .grid3 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
   section { padding: 3.25rem 0; }
 }
+
+/* Cal.com booking (off until cal_link is set) */
+.cal-box { background: #fff; border-radius: 12px; padding: 1rem; min-height: 600px; margin-bottom: 2rem; overflow: auto; }
+#book-fallback.small { max-width: 640px; }
