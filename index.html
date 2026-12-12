@@ -20,16 +20,16 @@
   <header class="site-header">
     <div class="wrap">
       <a class="logo" href="index.html" aria-label="Lupe's Cuts home"><span class="script">Lupe's</span><span class="block">CUTS</span></a>
-      <button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button>
-      <nav class="nav">
+      <nav class="nav" id="menu">
         <a href="index.html#services" data-i18n="nav_services">Services</a>
         <a href="gallery.html" data-i18n="nav_gallery">Gallery</a>
         <a href="contact.html" data-i18n="nav_contact">Contact</a>
-        <div class="lang" role="group" aria-label="Language / Idioma">
-          <button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="es" aria-pressed="false">ES</button>
-        </div>
         <a class="btn btn-red" href="book.html" data-i18n="book">Book now</a>
       </nav>
+      <div class="lang" role="group" aria-label="Language / Idioma">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="es" aria-pressed="false">ES</button>
+      </div>
+      <button class="nav-toggle" aria-label="Menu" aria-controls="menu" aria-expanded="false">☰</button>
     </div>
   </header>
   <main>
@@ -70,11 +70,11 @@
     <section class="work">
       <div class="wrap">
         <h2 data-i18n="work_h">Fresh from the chair</h2>
-        <div class="grid4">
-          <img class="photo reveal" style="--r:-3deg" src="images/cut-01.jpg" alt="Textured top with taper" loading="lazy">
-          <img class="photo reveal" style="--r:2deg" src="images/cut-03.jpg" alt="Curly top with fade" loading="lazy">
-          <img class="photo reveal" style="--r:-1deg" src="images/cut-08.jpg" alt="Pompadour with low fade" loading="lazy">
-          <img class="photo reveal" style="--r:3deg" src="images/cut-09.jpg" alt="Fade and styled top" loading="lazy">
+        <div class="grid4 swipe">
+          <img class="photo reveal" style="--r:-3deg" src="images/cut-01.jpg" srcset="images/cut-01-sm.jpg 600w, images/cut-01.jpg 1000w" sizes="(max-width: 900px) 75vw, 280px" alt="Textured top with taper" loading="lazy">
+          <img class="photo reveal" style="--r:2deg" src="images/cut-03.jpg" srcset="images/cut-03-sm.jpg 600w, images/cut-03.jpg 1000w" sizes="(max-width: 900px) 75vw, 280px" alt="Curly top with fade" loading="lazy">
+          <img class="photo reveal" style="--r:-1deg" src="images/cut-08.jpg" srcset="images/cut-08-sm.jpg 600w, images/cut-08.jpg 1000w" sizes="(max-width: 900px) 75vw, 280px" alt="Pompadour with low fade" loading="lazy">
+          <img class="photo reveal" style="--r:3deg" src="images/cut-09.jpg" srcset="images/cut-09-sm.jpg 600w, images/cut-09.jpg 1000w" sizes="(max-width: 900px) 75vw, 280px" alt="Fade and styled top" loading="lazy">
         </div>
         <a class="more-link" href="gallery.html" data-i18n="see_gallery">See the full gallery →</a>
       </div>
@@ -83,7 +83,7 @@
       <div class="wrap">
         <p class="eyebrow"><span class="stars">★★★★★</span> <span data-i18n="rating">5.0 on Yelp</span></p>
         <h2 data-i18n="reviews_h">What clients say</h2>
-        <div class="review-grid">
+        <div class="review-grid swipe">
           <blockquote class="review"><p>“She listens to what you want and makes it happen. Her barbershop brings a home with the best music, las románticas.”</p><cite>Ms D. · Yelp</cite></blockquote>
           <blockquote class="review"><p>“I've been bringing my son to Lupe since he was in middle school! He's now 19! The vibe is calm and her studio is always super clean.”</p><cite>Lindsie D. · Yelp</cite></blockquote>
           <blockquote class="review"><p>“Nice place, quality haircuts, and best of all affordable! Also offers coffee and delicious Mexican candy.”</p><cite>Gus R. · Yelp</cite></blockquote>

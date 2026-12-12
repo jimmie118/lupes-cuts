@@ -20,16 +20,16 @@
   <header class="site-header">
     <div class="wrap">
       <a class="logo" href="index.html" aria-label="Lupe's Cuts home"><span class="script">Lupe's</span><span class="block">CUTS</span></a>
-      <button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button>
-      <nav class="nav">
+      <nav class="nav" id="menu">
         <a href="index.html#services" data-i18n="nav_services">Services</a>
         <a href="gallery.html" data-i18n="nav_gallery">Gallery</a>
         <a href="contact.html" aria-current="page" data-i18n="nav_contact">Contact</a>
-        <div class="lang" role="group" aria-label="Language / Idioma">
-          <button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="es" aria-pressed="false">ES</button>
-        </div>
         <a class="btn btn-red" href="book.html" data-i18n="book">Book now</a>
       </nav>
+      <div class="lang" role="group" aria-label="Language / Idioma">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="es" aria-pressed="false">ES</button>
+      </div>
+      <button class="nav-toggle" aria-label="Menu" aria-controls="menu" aria-expanded="false">☰</button>
     </div>
   </header>
   <main>
@@ -46,9 +46,10 @@
           <p><a href="tel:+13238412030">(323) 841-2030</a><br><a href="https://www.instagram.com/lupes_cuts/" rel="noopener">@lupes_cuts</a> <span data-i18n="ig">on Instagram</span></p>
           <h3 style="margin-top:1.5rem" data-i18n="hours_h">Hours</h3>
           <table class="hours"><tbody data-hours></tbody></table>
+          <a class="btn btn-black directions" href="https://www.google.com/maps/dir/?api=1&amp;destination=2716+N+Broadway+Ste+205+Los+Angeles+CA+90031" rel="noopener" data-i18n="directions">Get directions</a>
           <iframe class="map" title="Map to Lupe's Cuts" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=2716+N+Broadway+Ste+205,+Los+Angeles,+CA+90031&amp;z=16&amp;output=embed"></iframe>
         </div>
-        <div class="card" style="text-align:center">
+        <div class="card first-on-phone" style="text-align:center">
           <h3 data-i18n="book_box_h">Text or call</h3>
           <p class="big-number">(323) 841-2030</p>
           <div class="actions" style="justify-content:center">

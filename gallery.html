@@ -20,16 +20,16 @@
   <header class="site-header">
     <div class="wrap">
       <a class="logo" href="index.html" aria-label="Lupe's Cuts home"><span class="script">Lupe's</span><span class="block">CUTS</span></a>
-      <button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button>
-      <nav class="nav">
+      <nav class="nav" id="menu">
         <a href="index.html#services" data-i18n="nav_services">Services</a>
         <a href="gallery.html" aria-current="page" data-i18n="nav_gallery">Gallery</a>
         <a href="contact.html" data-i18n="nav_contact">Contact</a>
-        <div class="lang" role="group" aria-label="Language / Idioma">
-          <button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="es" aria-pressed="false">ES</button>
-        </div>
         <a class="btn btn-red" href="book.html" data-i18n="book">Book now</a>
       </nav>
+      <div class="lang" role="group" aria-label="Language / Idioma">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="es" aria-pressed="false">ES</button>
+      </div>
+      <button class="nav-toggle" aria-label="Menu" aria-controls="menu" aria-expanded="false">☰</button>
     </div>
   </header>
   <main>
@@ -46,18 +46,18 @@
              <behold-widget feed-id="YOUR_FEED_ID"></behold-widget>
              <script type="module" src="https://w.behold.so/widget.js"></script> -->
         <div class="grid3">
-          <img class="photo reveal" style="--r:-3deg" src="images/cut-01.jpg" alt="Textured top with taper" loading="lazy">
-          <img class="photo reveal" style="--r:2deg" src="images/cut-02.jpg" alt="Mid fade" loading="lazy">
-          <img class="photo reveal" style="--r:-1deg" src="images/cut-03.jpg" alt="Curly top with fade" loading="lazy">
-          <img class="photo reveal" style="--r:3deg" src="images/cut-04.jpg" alt="Clean taper, back view" loading="lazy">
-          <img class="photo reveal" style="--r:-2deg" src="images/cut-05.jpg" alt="Classic side part" loading="lazy">
-          <img class="photo reveal" style="--r:1deg" src="images/cut-06.jpg" alt="Perm in progress" loading="lazy">
-          <img class="photo reveal" style="--r:-3deg" src="images/cut-07.jpg" alt="Beard and fade" loading="lazy">
-          <img class="photo reveal" style="--r:2deg" src="images/cut-08.jpg" alt="Pompadour with low fade" loading="lazy">
-          <img class="photo reveal" style="--r:-1deg" src="images/cut-09.jpg" alt="Fade and styled top" loading="lazy">
-          <img class="photo reveal" style="--r:3deg" src="images/cut-10.jpg" alt="Classic short cut" loading="lazy">
-          <img class="photo reveal" style="--r:-2deg" src="images/lupe-cutting.jpg" alt="Lupe at work" loading="lazy">
-          <img class="photo reveal" style="--r:1deg" src="images/station.jpg" alt="Lupe's station" loading="lazy">
+          <img class="photo reveal" style="--r:-3deg" src="images/cut-01.jpg" srcset="images/cut-01-sm.jpg 600w, images/cut-01.jpg 1000w" sizes="(max-width: 900px) 75vw, 280px" alt="Textured top with taper" loading="lazy">
+          <img class="photo reveal" style="--r:2deg" src="images/cut-02.jpg" srcset="images/cut-02-sm.jpg 600w, images/cut-02.jpg 1000w" sizes="(max-width: 900px) 75vw, 280px" alt="Mid fade" loading="lazy">
+          <img class="photo reveal" style="--r:-1deg" src="images/cut-03.jpg" srcset="images/cut-03-sm.jpg 600w, images/cut-03.jpg 1000w" sizes="(max-width: 900px) 75vw, 280px" alt="Curly top with fade" loading="lazy">
+          <img class="photo reveal" style="--r:3deg" src="images/cut-04.jpg" srcset="images/cut-04-sm.jpg 600w, images/cut-04.jpg 1000w" sizes="(max-width: 900px) 75vw, 280px" alt="Clean taper, back view" loading="lazy">
+          <img class="photo reveal" style="--r:-2deg" src="images/cut-05.jpg" srcset="images/cut-05-sm.jpg 600w, images/cut-05.jpg 1000w" sizes="(max-width: 900px) 75vw, 280px" alt="Classic side part" loading="lazy">
+          <img class="photo reveal" style="--r:1deg" src="images/cut-06.jpg" srcset="images/cut-06-sm.jpg 600w, images/cut-06.jpg 1000w" sizes="(max-width: 900px) 75vw, 280px" alt="Perm in progress" loading="lazy">
+          <img class="photo reveal" style="--r:-3deg" src="images/cut-07.jpg" srcset="images/cut-07-sm.jpg 600w, images/cut-07.jpg 1000w" sizes="(max-width: 900px) 75vw, 280px" alt="Beard and fade" loading="lazy">
+          <img class="photo reveal" style="--r:2deg" src="images/cut-08.jpg" srcset="images/cut-08-sm.jpg 600w, images/cut-08.jpg 1000w" sizes="(max-width: 900px) 75vw, 280px" alt="Pompadour with low fade" loading="lazy">
+          <img class="photo reveal" style="--r:-1deg" src="images/cut-09.jpg" srcset="images/cut-09-sm.jpg 600w, images/cut-09.jpg 1000w" sizes="(max-width: 900px) 75vw, 280px" alt="Fade and styled top" loading="lazy">
+          <img class="photo reveal" style="--r:3deg" src="images/cut-10.jpg" srcset="images/cut-10-sm.jpg 600w, images/cut-10.jpg 1000w" sizes="(max-width: 900px) 75vw, 280px" alt="Classic short cut" loading="lazy">
+          <img class="photo reveal" style="--r:-2deg" src="images/lupe-cutting.jpg" srcset="images/lupe-cutting-sm.jpg 600w, images/lupe-cutting.jpg 1000w" sizes="(max-width: 900px) 75vw, 280px" alt="Lupe at work" loading="lazy">
+          <img class="photo reveal" style="--r:1deg" src="images/station.jpg" srcset="images/station-sm.jpg 600w, images/station.jpg 1000w" sizes="(max-width: 900px) 75vw, 280px" alt="Lupe's station" loading="lazy">
         </div>
       </div>
     </section>
