@@ -146,6 +146,8 @@ textarea { min-height: 140px; resize: vertical; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } .reveal { opacity: 1; transform: rotate(var(--r, 0deg)); } }
 
 .directions { margin-top: 1rem; }
+/* Sticky action bar: phones only */
+.mbar { display: none; }
 .site-header .wrap { flex-wrap: nowrap; gap: 1.6rem; }
 .site-header .nav { margin-left: auto; }
 .site-header .lang { flex: none; }
@@ -192,6 +194,24 @@ textarea { min-height: 140px; resize: vertical; }
   .map { height: 220px; }
   .big-number { font-size: 2.6rem; }
   .site-footer .wrap { flex-direction: column; gap: .5rem; }
+
+  /* Sticky Book / Text / Call bar */
+  .mbar { display: grid; position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); background: var(--ink); box-shadow: 0 -8px 24px rgba(0,0,0,.35); }
+  .mbar a { display: flex; align-items: center; justify-content: center; min-height: 50px; border-radius: 8px; font-weight: 800; font-size: 1rem; text-decoration: none; background: #2a2a2d; color: #fff; }
+  .mbar a:first-child { background: var(--red); }
+  body { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
+
+  /* Compact hero: small sign badge above the headline so services show on the first screen */
+  .hero { padding: 1.25rem 0 2rem; }
+  .hero .wrap { gap: 1.1rem; }
+  .hero-art { order: -1; justify-content: flex-start; }
+  .sign { padding: .6rem .9rem; border-width: 4px; border-radius: 14px; }
+  .sign .s1 { font-size: 2rem; } .sign .s2 { font-size: 1.2rem; letter-spacing: .12em; margin-top: .1rem; } .sign .s3 { display: none; }
+  .pole { margin-left: 18px; filter: drop-shadow(0 8px 12px rgba(0,0,0,.4)); }
+  .pole .tube { height: 70px; width: 22px; } .pole .cap { width: 36px; height: 12px; } .pole .ball { width: 16px; height: 16px; } .pole .tip { width: 14px; height: 10px; }
+  .pole .arm { width: 50px; height: 6px; right: calc(50% + 6px); } .pole .arm::after { width: 12px; height: 12px; top: -3px; right: -4px; }
+  .hero h1 { font-size: clamp(3.2rem, 16vw, 4.4rem); }
+  .services { padding-top: 2.25rem; }
 }
 @media (hover: none) { .photo:hover { transform: rotate(var(--r, 0deg)); box-shadow: 0 14px 24px rgba(0,0,0,.3); } .btn:hover { transform: none; } }
 
