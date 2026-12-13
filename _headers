@@ -3,3 +3,6 @@ https://:project.pages.dev/*
 
 https://:version.:project.pages.dev/*
   X-Robots-Tag: noindex
+
+https://lupes-cuts.jimmie11895.workers.dev/*
+  X-Robots-Tag: noindex
